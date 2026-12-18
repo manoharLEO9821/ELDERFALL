@@ -1,0 +1,8 @@
+﻿# Block everything by default
+*
+
+# Allow ONLY these safe files on GitHub
+!.gitignore
+!README.md
+!website.py
+!.env.example
